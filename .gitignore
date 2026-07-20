@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Regenerable crop cache - rebuilt automatically by build_presentation.py
+assets/sourced_photos/cropped/

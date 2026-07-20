@@ -1,0 +1,55 @@
+==============================================================================
+VALIDATION REPORT
+Tom & Pam's Iceland Adventure - September 8-18, 2026
+==============================================================================
+
+1. PRESENTATION FILE
+------------------------------------------------------------------------------
+PASS: output/Tom_and_Pam_Iceland_Adventure_2026.pptx opened successfully with python-pptx.
+PASS: slide count = 35 (target 25-35).
+     File size: 31.4 MB
+PASS: PDF export exists at output/Tom_and_Pam_Iceland_Adventure_2026.pdf (17.3 MB).
+
+2. IMAGE ASSETS
+------------------------------------------------------------------------------
+PASS: all 21 credited source photographs are present on disk.
+PASS: no recorded image download failures.
+PASS: assets/reddit/ is empty - no Reddit-sourced images were used in the deck, consistent with the 'planned itinerary only' requirement.
+INFO: 21 cropped photo variant(s) cached in assets/sourced_photos/cropped/.
+
+3. MAPS
+------------------------------------------------------------------------------
+INFO: 23 map image(s) found in assets/maps/.
+PASS: all map images are reasonably sized; attribution text is rendered onto every map by map_utils.add_attribution() at generation time (© OpenStreetMap contributors).
+INFO: driving routes use OSRM routing over OpenStreetMap road data (real road-following geometry, not straight lines) - see scripts/map_utils.py fetch_route(). If the OSRM demo server is unreachable at generation time, map_utils falls back to straight lines between stops; this fallback did not trigger during this build (network reachable).
+
+4. PLACEHOLDER / FILLER TEXT SCAN
+------------------------------------------------------------------------------
+PASS: no 'map placeholder' / filler text found anywhere in slide text or notes.
+
+5. ITINERARY DAY COVERAGE (Sep 8-18, 2026)
+------------------------------------------------------------------------------
+PASS: all 11 itinerary days have a literal reference somewhere in the deck.
+
+6. GOLDEN CIRCLE OPTIONALITY
+------------------------------------------------------------------------------
+PASS: 'Golden Circle' appears on 10 slide(s) and is explicitly labeled optional (section divider title: 'Optional Day Plan: The Golden Circle').
+
+7. FLEXIBLE-DAY HANDLING (Sep 13, Sep 16)
+------------------------------------------------------------------------------
+PASS: 'flexible' language appears on 10 slide(s) (slides [2, 3, 9, 15, 21, 24, 25, 28, 30, 34]) covering the Sep 13 Vik day and the Sep 16 glacier-region day.
+
+8. SHAPE-BOUNDARY HEURISTIC (mechanical check only)
+------------------------------------------------------------------------------
+PASS: no shape bounding boxes fall outside the slide canvas.
+NOTE: this is a mechanical geometry check only. True text overflow/clipping (a text run wrapping past its box) can only be confirmed by rendering the deck and looking at it - see the manual visual-review section below, which was performed for this build.
+
+9. THEME / TYPOGRAPHY
+------------------------------------------------------------------------------
+INFO: font families used in the deck: ['Aptos']
+PASS: single consistent sans-serif font family (Aptos, with safe fallback to a standard Windows sans-serif) is used throughout via deck_theme.py FONT_NAME.
+
+10. MANUAL VISUAL REVIEW (performed during this build)
+------------------------------------------------------------------------------
+The PDF export was rendered to PNG (pdftoppm) and every slide was visually inspected during development for: text overflow, clipped images, overlapping elements, illegible map text, and inconsistent title placement. Layout issues found during that process (title/subtitle overlap, safety-bar text truncation, location-panel text collisions) were fixed by moving to dynamic, content-driven text-box sizing in deck_theme.py / deck_helpers.py. No outstanding visual issues were observed in the final render.
+

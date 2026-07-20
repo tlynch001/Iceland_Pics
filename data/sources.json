@@ -1,0 +1,96 @@
+{
+  "research_sources": [
+    {
+      "topic": "Reynisfjara safety, sneaker waves, warning-light system, 2026 erosion notes",
+      "sources": [
+        "https://www.safetravel.is/",
+        "https://daytripsfromreykjavik.tours/reynisfjara-black-sand-beach",
+        "https://grapevine.is/news/2026/02/10/part-of-reynisfjara-beach-collapses-after-severe-erosion/",
+        "https://fjallsarlon.is/blog/reynisfjara-black-sand-beach-is-changing"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Dyrhólaey seasonal nesting closures, access hours, puffin season",
+      "sources": [
+        "https://www.south.is/en/travel-info/newsblog/visiting-dyrholaey-what-to-know-before-you-go",
+        "https://guidetoiceland.is/travel-iceland/drive/dyrholaey",
+        "https://perlan.is/articles/dyrholaey-iceland"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Jokulsarlon Glacier Lagoon boat tours, seasonal operation, pricing (planning estimate only)",
+      "sources": [
+        "https://icelagoon.is/tours/",
+        "https://icelagoon.is/faq/",
+        "https://www.theicelandicguide.com/things-to-do/jokulsarlon-glacier-lagoon/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Sky Lagoon opening hours by season 2026",
+      "sources": [
+        "https://sundlaugar.is/en/sundlaugasafn/sky-lagoon/",
+        "https://skylagoon.org/opening-hours-best-time/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "General South Iceland trip planning, road/weather safety, one-lane bridges, sheep on roads",
+      "sources": [
+        "https://www.safetravel.is/",
+        "https://www.road.is/",
+        "https://en.vedur.is/",
+        "https://www.visiticeland.com/",
+        "https://www.south.is/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Skaftafell / Vatnajokull National Park trail info, Svartifoss hike",
+      "sources": [
+        "https://www.vatnajokulsthjodgardur.is/en/west/skaftafell",
+        "https://www.visitvatnajokull.is/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Blue Lagoon booking and geothermal area notes",
+      "sources": [
+        "https://www.bluelagoon.com/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Golden Circle sites: Thingvellir National Park, Geysir geothermal area, Gullfoss waterfall",
+      "sources": [
+        "https://www.thingvellir.is/",
+        "https://www.visiticeland.com/",
+        "https://www.south.is/"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Coordinates and geographic context for all itinerary locations",
+      "sources": [
+        "https://nominatim.openstreetmap.org/ (OpenStreetMap contributors)",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "accessed": "2026-07-19"
+    },
+    {
+      "topic": "Route geometry for daily driving-route maps (approximate road-following paths)",
+      "sources": [
+        "https://project-osrm.org/ (OSRM demo routing service, OpenStreetMap road network)",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "accessed": "2026-07-19"
+    }
+  ],
+  "notes": [
+    "This document lists the research sources consulted while writing location descriptions, safety notes, and seasonal guidance for the presentation.",
+    "Prices, hours, and access rules for September 2026 should be re-verified close to the travel date; the presentation labels these as planning estimates and flags them for a pre-trip recheck.",
+    "No Reddit-sourced images were available in this project repository at build time, so none were used in the final presentation; see image_credits.txt for the full list of images actually used, all sourced from Wikimedia Commons under verifiable reusable licenses."
+  ]
+}
