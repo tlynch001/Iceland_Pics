@@ -4,10 +4,11 @@ A Python toolchain that generates a polished, personalized PowerPoint travel
 guide for a September 8–18, 2026 Iceland road trip: **Reykjavík → the South
 Coast (Vík) → the glacier region (Jökulsárlón) → back to Keflavík**.
 
-The output is a 35-slide, 16:9 deck that works both as a planning document
-(itinerary, hotel plan, practical notes) and a printable roadbook (per-stop
-maps, GPS coordinates, visit times, safety notes) — plus a matching PDF, an
-image/map credit list, and a validation report.
+The output is a 38-slide, 16:9 "Anchor Experience" deck — one defining hike
+or place per day rather than a checklist of attractions — that works both as
+a planning document (itinerary, hotel plan, practical notes) and a printable
+roadbook (per-stop maps, GPS coordinates, visit times, safety notes) — plus a
+matching PDF, an image/map credit list, and a validation report.
 
 ## Anchor Experience itinerary redesign
 
@@ -18,11 +19,17 @@ attractions — researched hikes near Vík, between Vík and Skaftafell, and
 near Skaftafell/Jökulsárlón, each with distance, elevation, difficulty,
 crowd level, and a note on whether it fits a moderate, non-technical hiking
 style (3–6 miles, no scrambling, no ropes, no river fords). It ends with a
-sorted comparison table and a revised day-by-day itinerary. `data/itinerary.json`,
-`data/locations.json`, and `data/sources.json` have been updated to match
-this redesign; the presentation itself (photos, maps, and slide content for
-the newly added locations) has not yet been rebuilt from it — see that file
-for what would be needed to do so.
+sorted comparison table and a revised day-by-day itinerary.
+
+This redesign is now the deck's default content. `data/itinerary.json`,
+`data/locations.json`, `data/sources.json`, and `data/image_credits.json`
+were all updated to match, five new researched anchor hikes got their own
+photos and maps (Reynisfjall Ridge Walk, Þakgil, Systrafoss & Systravatn,
+Múlagljúfur, Vestrahorn & Stokksnes), the Golden Circle was demoted to a
+clearly optional alternative, and Kvernufoss / a dedicated Skógafoss stop
+were dropped in favor of the "one waterfall pairing" (Seljalandsfoss &
+Gljúfrabúi). `scripts/build_presentation.py` builds this Anchor Experience
+edition end to end; there is no separate "old" deck to choose between.
 
 ## What gets produced
 
@@ -30,7 +37,7 @@ Running the full pipeline produces, in `output/`:
 
 | File | Description |
 |---|---|
-| `Tom_and_Pam_Iceland_Adventure_2026.pptx` | The final PowerPoint, 16:9, ~35 slides |
+| `Tom_and_Pam_Iceland_Adventure_2026.pptx` | The final PowerPoint, 16:9, 38 slides |
 | `Tom_and_Pam_Iceland_Adventure_2026.pdf` | PDF export of the same deck |
 | `image_credits.txt` | Every photo & map source, photographer, license, URL, access date |
 | `validation_report.txt` | Automated QA report (slide count, missing assets, placeholder scan, etc.) |
@@ -218,7 +225,9 @@ binary on most Linux distributions.
 
 `scripts/validate_presentation.py` re-opens the built `.pptx` and checks:
 
-- The file opens successfully and the slide count is in the 25–35 target range.
+- The file opens successfully and the slide count is in the 25–40 target range
+  (raised from 25–35 for the Anchor Experience edition, which deliberately
+  adds five extra researched-hike slides plus a philosophy slide).
 - Every credited photo file exists on disk; no Reddit-sourced images are used.
 - No literal "map placeholder" or other filler text remains anywhere.
 - Every itinerary day (Sep 8–18) is referenced somewhere in the deck.
