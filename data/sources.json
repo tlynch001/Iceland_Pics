@@ -72,6 +72,58 @@
       "accessed": "2026-07-19"
     },
     {
+      "topic": "Anchor Experience itinerary redesign: hidden/lesser-known hikes near Vik (Thakgil, Reynisfjall, Hjorleifshofdi) - distances, elevation, difficulty, crowd levels",
+      "sources": [
+        "https://thephotohikes.com/thakgil-hiking-and-camping/",
+        "https://epiciceland.net/thakgil-guide-best-hiking-trails/",
+        "https://www.iceland-dream.com/guide/south/remundargil",
+        "https://www.alltrails.com/trail/iceland/southern/reynisfjall-mountain-from-vik",
+        "https://reynisfjarabeach.org/hike/",
+        "https://www.horizonrando.fr/en/iceland/reynisfjall/",
+        "https://www.alltrails.com/en-gb/trail/iceland/southern/hjorleifshofdi-historical-promontory",
+        "https://fernwehmotive.de/en/wanderung-hjoerleifshoefdi-island/",
+        "https://guidetoiceland.is/connect-with-locals/regina/the-historical-hjorleifshofdi-promontory-part-ii-the-hike-and-the-inhabitants"
+      ],
+      "accessed": "2026-07-20"
+    },
+    {
+      "topic": "Anchor Experience itinerary redesign: hidden walks and viewpoints between Vik and Skaftafell (Fjadrargljufur, Systrafoss/Systravatn, Kirkjugolf/Systrastapi, Nupsstadarskogar, Lomagnupur, Fagrifoss/F206)",
+      "sources": [
+        "https://www.alltrails.com/trail/iceland/southern/fjadrargljufur-canyon",
+        "https://www.iceland.org/canyons/fjadrargljufur",
+        "https://guidetoiceland.is/travel-iceland/drive/fjadrargljufur",
+        "https://www.komoot.com/smarttour/1264003",
+        "https://www.alltrails.com/trail/iceland/southern/kirkjubaejarklaustur-systravatn",
+        "https://guidetoiceland.is/travel-iceland/drive/systrastapi",
+        "https://guidetoiceland.is/travel-iceland/drive/kirkjugolf",
+        "https://thephotohikes.com/hvitarfoss-and-nupsarfoss/",
+        "https://arctichiking.is/iceland-tours/a-classic-icelandic-trail-nupsstadaskogar-to-skaftafell/",
+        "https://thephotohikes.com/the-lomagnupur-hike/",
+        "https://www.firefly.is/places-to-go/lomagnupur-mountain-iceland/",
+        "https://www.iceland.org/waterfall/fagrifoss",
+        "https://www.campsire.com/f-roads-in-iceland/f206-lakavegur"
+      ],
+      "accessed": "2026-07-20"
+    },
+    {
+      "topic": "Anchor Experience itinerary redesign: alternatives and additions to Svartifoss near Skaftafell, and Mulagljufur Canyon / Vestrahorn near Jokulsarlon",
+      "sources": [
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/svartifoss-sjonarnipa-s6",
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/sjonarnipa-s5",
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/svartifoss-sjonarsker-sel-s2",
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/m1-baejarstadarskogur-hike",
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/destination-morsardalur",
+        "https://www.alltrails.com/trail/iceland/eastern/hangandifoss-waterfall-mulagljufur-canyon",
+        "https://dreamyadventurers.com/mulagljufur-canyon-hike/",
+        "https://guidetoiceland.is/travel-iceland/drive/mulagljufur-canyon-1",
+        "https://backpackersintheworld.com/mulagljufur-canyon-hike/",
+        "https://www.hertz.is/iceland-attractions/stokksnes/",
+        "https://www.vestrahorn.is/",
+        "https://planpackexplore.com/how-to-visit-vestrahorn-and-stokksnes-beach/"
+      ],
+      "accessed": "2026-07-20"
+    },
+    {
       "topic": "Coordinates and geographic context for all itinerary locations",
       "sources": [
         "https://nominatim.openstreetmap.org/ (OpenStreetMap contributors)",
@@ -91,6 +143,8 @@
   "notes": [
     "This document lists the research sources consulted while writing location descriptions, safety notes, and seasonal guidance for the presentation.",
     "Prices, hours, and access rules for September 2026 should be re-verified close to the travel date; the presentation labels these as planning estimates and flags them for a pre-trip recheck.",
-    "No Reddit-sourced images were available in this project repository at build time, so none were used in the final presentation; see image_credits.txt for the full list of images actually used, all sourced from Wikimedia Commons under verifiable reusable licenses."
+    "No Reddit-sourced images were available in this project repository at build time, so none were used in the final presentation; see image_credits.txt for the full list of images actually used, all sourced from Wikimedia Commons under verifiable reusable licenses.",
+    "See ANCHOR_EXPERIENCE_ITINERARY.md for the full hike-by-hike research writeup (distance, elevation, difficulty, crowd level, and why-it-fits-the-trip-style notes) behind the 2026-07-20 itinerary redesign, plus a note on trails that were researched but excluded (Fagrifoss/F206, Nupsstadarskogar/Hvitarfoss, Systrastapi summit, Lomagnupur summit, Kristinartindar) because they require F-road/4x4 access, river fords, or rope/chain-assisted climbing that doesn't fit a no-scrambling, no-exposure, no-river-crossing hiking style.",
+    "Distances, elevation gain, and difficulty ratings for the newly researched hikes are aggregated from multiple travel-blog and crowdsourced-trail sources (AllTrails, Komoot, and Vatnajokull National Park's official trail pages) rather than a single authoritative survey; re-verify current trail status, access-road condition, and any entrance fees shortly before the trip."
   ]
 }

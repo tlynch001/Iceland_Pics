@@ -45,7 +45,12 @@ PDF_PATH = os.path.join(OUTPUT_DIR, "Tom_and_Pam_Iceland_Adventure_2026.pdf")
 REPORT_PATH = os.path.join(OUTPUT_DIR, "validation_report.txt")
 
 TARGET_MIN_SLIDES = 25
-TARGET_MAX_SLIDES = 35
+# Raised from the original 35-slide guidance for the "checklist" itinerary:
+# the 2026-07-20 Anchor Experience redesign deliberately adds five new
+# researched hikes (Reynisfjall, Thakgil, Systrafoss & Systravatn,
+# Mulagljufur, Vestrahorn) plus a philosophy slide, each with a full,
+# non-negotiable location slide - see ANCHOR_EXPERIENCE_ITINERARY.md.
+TARGET_MAX_SLIDES = 40
 
 PLACEHOLDER_PATTERNS = ["map placeholder", "placeholder image", "lorem ipsum", "todo:", "tbd map"]
 

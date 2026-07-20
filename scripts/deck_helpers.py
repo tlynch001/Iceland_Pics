@@ -200,18 +200,18 @@ def _style_table(table, header=True, font_size=13):
 
 def itinerary_table_slide(prs, days):
     slide = new_slide(prs)
-    theme.add_title(slide, "Trip-at-a-Glance Itinerary", subtitle="September 8-18, 2026  \u2022  11 days, Reykjavik to the glacier lagoon and back")
+    theme.add_title(slide, "Trip-at-a-Glance Itinerary", subtitle="September 8-18, 2026  \u2022  11 days, one Anchor Experience per day, Reykjavik to the glacier lagoon and back")
     top = theme.CONTENT_TOP
     rows = len(days) + 1
     cols = 3
     table_w = theme.SLIDE_W - 2 * theme.MARGIN
     table_h = Inches(5.55)
     gtable = slide.shapes.add_table(rows, cols, theme.MARGIN, top, table_w, table_h).table
-    gtable.columns[0].width = Inches(1.7)
-    gtable.columns[1].width = Inches(2.55)
-    gtable.columns[2].width = table_w - Inches(1.7) - Inches(2.55)
+    gtable.columns[0].width = Inches(1.55)
+    gtable.columns[1].width = Inches(1.65)
+    gtable.columns[2].width = table_w - Inches(1.55) - Inches(1.65)
 
-    headers = ["Day / Date", "Overnight", "Plan"]
+    headers = ["Day / Date", "Overnight", "Anchor Experience"]
     for c, h in enumerate(headers):
         cell = gtable.cell(0, c)
         cell.text = h
@@ -221,19 +221,23 @@ def itinerary_table_slide(prs, days):
         cell.fill.fore_color.rgb = theme.CHARCOAL
 
     for r, day in enumerate(days, start=1):
-        date_short = day["date"].split(",")[1].strip() if "," in day["date"] else day["date"]
+        # Compact "Day N - Sep D" form, deliberately short so this column
+        # never wraps to more than one line - a wrapped date column was
+        # previously pushing the 12-row table taller than the slide,
+        # silently cutting off the last several days when rendered.
+        date_part = day["date"].split(",")[1].strip() if "," in day["date"] else day["date"]
+        month_day = date_part.replace("September", "Sep")
         cell0 = gtable.cell(r, 0)
-        theme.set_paragraph(cell0.text_frame.paragraphs[0], f"Day {day['day_number']}\n{date_short}", size=12, color=theme.CHARCOAL, bold=True, space_after=0)
-        cell0.text_frame.paragraphs[0].text = f"Day {day['day_number']} \u2013 {date_short}"
+        theme.set_paragraph(cell0.text_frame.paragraphs[0], f"Day {day['day_number']} \u2013 {month_day}", size=11, color=theme.CHARCOAL, bold=True, space_after=0)
 
         cell1 = gtable.cell(r, 1)
-        theme.set_paragraph(cell1.text_frame.paragraphs[0], day["overnight"], size=12, color=theme.SLATE_BLUE, space_after=0)
+        theme.set_paragraph(cell1.text_frame.paragraphs[0], day["overnight"], size=11, color=theme.SLATE_BLUE, space_after=0)
 
         cell2 = gtable.cell(r, 2)
-        plan_text = day["title"]
+        plan_text = day.get("anchor_experience") or day["title"]
         if day.get("flexible_choice"):
-            plan_text += "  (flexible / optional choice)"
-        theme.set_paragraph(cell2.text_frame.paragraphs[0], plan_text, size=12, color=theme.CHARCOAL, space_after=0)
+            plan_text += "  (flexible choice)"
+        theme.set_paragraph(cell2.text_frame.paragraphs[0], plan_text, size=11, color=theme.CHARCOAL, space_after=0)
 
         bg = theme.OFF_WHITE if r % 2 == 0 else theme.SOFT_GRAY
         for c in range(3):

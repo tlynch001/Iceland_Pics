@@ -37,6 +37,14 @@ PIN_MAPS = [
     ("skaftafell_svartifoss", 64.0277, -16.9753, 12),
     ("blue_lagoon", 63.8792, -22.4443, 13),
     ("vik", 63.4188, -19.0055, 12),
+    # Anchor Experience redesign additions
+    ("reynisfjall", 63.42175, -19.01333, 13),
+    ("mulagljufur", 64.0090, -16.3660, 13),
+    ("vestrahorn", 64.2515, -14.9743, 12),
+    ("systrafoss_systravatn", 63.7893, -18.0562, 13),
+    ("fjadrargljufur", 63.7697, -18.1719, 13),
+    ("thakgil", 63.5304, -18.8888, 13),
+    ("hjorleifshofdi", 63.4151, -18.7434, 13),
 ]
 
 
@@ -60,31 +68,29 @@ def build_cluster_maps():
         height=750,
     )
 
-    print("Cluster map: vik_area")
+    print("Cluster map: vik_flexible (Day 6 anchor choice - Thakgil vs Hjorleifshofdi)")
     render_route_map(
         [
             Stop(1, "Vik", *VIK),
-            Stop(2, "Reynisfjara", 63.4044, -19.0588),
-            Stop(3, "Dyrholaey", 63.3988, -19.1266),
-            Stop(4, "Thakgil", 63.5304, -18.8888, optional=True),
-            Stop(5, "Reynisfjall", 63.4401, -19.0322, optional=True),
-            Stop(6, "Hjorleifshofdi", 63.4151, -18.7434, optional=True),
+            Stop(2, "Thakgil", 63.5304, -18.8888),
+            Stop(3, "Hjorleifshofdi", 63.4151, -18.7434),
         ],
-        os.path.join(MAPS_DIR, "vik_area.png"),
+        os.path.join(MAPS_DIR, "vik_flexible.png"),
         width=1200,
         height=820,
     )
 
-    print("Cluster map: glacier_flexible")
+    print("Cluster map: glacier_flexible (Day 9 anchor choice - Mulagljufur vs Vestrahorn)")
     render_route_map(
         [
-            Stop(1, "Jokulsarlon", *JOKULSARLON),
-            Stop(2, "Diamond Beach", 64.0431, -16.1782),
-            Stop(3, "Skaftafell", 64.0277, -16.9753),
+            Stop(1, "Jokulsarlon area", *JOKULSARLON),
+            Stop(2, "Mulagljufur Canyon", 64.0090, -16.3660),
+            Stop(3, "Vestrahorn & Stokksnes (day-trip east)", 64.2515, -14.9743),
         ],
         os.path.join(MAPS_DIR, "glacier_flexible.png"),
-        width=1200,
-        height=750,
+        width=1280,
+        height=820,
+        route_label="Mulagljufur is a short drive; Vestrahorn is a full-day extension east via Hofn",
     )
 
 
@@ -118,14 +124,13 @@ def build_route_maps():
         route_label="Optional day plan",
     )
 
-    print("Route map: reykjavik to vik")
+    print("Route map: reykjavik to vik (via the one waterfall pairing)")
     render_route_map(
         [
             Stop(1, "Reykjavik", *REYKJAVIK),
-            Stop(2, "Seljalandsfoss", 63.6155, -19.9882),
-            Stop(3, "Skogafoss", 63.5321, -19.5113),
-            Stop(4, "Kvernufoss", 63.5287, -19.4805, optional=True),
-            Stop(5, "Vik", *VIK),
+            Stop(2, "Seljalandsfoss & Gljufrabui", 63.6155, -19.9882),
+            Stop(3, "Skogafoss", 63.5321, -19.5113, optional=True),
+            Stop(4, "Vik", *VIK),
         ],
         os.path.join(MAPS_DIR, "reykjavik_to_vik_route.png"),
         width=1280,
@@ -133,12 +138,14 @@ def build_route_maps():
         route_label="Route 1 (Hringvegur)",
     )
 
-    print("Route map: vik to jokulsarlon")
+    print("Route map: vik to the glacier region (via Systrafoss & Systravatn)")
     render_route_map(
         [
             Stop(1, "Vik", *VIK),
-            Stop(2, "Jokulsarlon", *JOKULSARLON),
-            Stop(3, "Diamond Beach", 64.0431, -16.1782),
+            Stop(2, "Systrafoss & Systravatn", 63.7893, -18.0562),
+            Stop(3, "Fjadrargljufur Canyon", 63.7697, -18.1719, optional=True),
+            Stop(4, "Jokulsarlon", *JOKULSARLON),
+            Stop(5, "Diamond Beach", 64.0431, -16.1782),
         ],
         os.path.join(MAPS_DIR, "vik_to_jokulsarlon_route.png"),
         width=1280,

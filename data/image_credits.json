@@ -133,18 +133,6 @@
       "date_accessed": "2026-07-19"
     },
     {
-      "slug": "kvernufoss",
-      "location_name": "Kvernufoss",
-      "file_path": "assets/sourced_photos/kvernufoss.jpg",
-      "commons_title": "File:Kvernufoss - Iceland (54770778525).jpg",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Kvernufoss_-_Iceland_(54770778525).jpg",
-      "artist": "Thomas Heins from Friesenheim, Deutschland",
-      "license": "CC BY 4.0",
-      "width": 3579,
-      "height": 5369,
-      "date_accessed": "2026-07-19"
-    },
-    {
       "slug": "vik",
       "location_name": "Vik i Myrdal (village church)",
       "file_path": "assets/sourced_photos/vik.jpg",
@@ -251,6 +239,54 @@
       "width": 5184,
       "height": 3456,
       "date_accessed": "2026-07-19"
+    },
+    {
+      "slug": "reynisfjall",
+      "location_name": "Reynisfjall Ridge Walk",
+      "file_path": "assets/sourced_photos/reynisfjall.jpg",
+      "commons_title": "File:View of Vik Iceland.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Vik_Iceland.jpg",
+      "artist": "Kevstan",
+      "license": "CC BY-SA 4.0",
+      "width": 4752,
+      "height": 3168,
+      "date_accessed": "2026-07-20"
+    },
+    {
+      "slug": "mulagljufur",
+      "location_name": "Mulagljufur Canyon",
+      "file_path": "assets/sourced_photos/mulagljufur.jpg",
+      "commons_title": "File:Mulagljufur.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mulagljufur.jpg",
+      "artist": "J24N",
+      "license": "CC BY-SA 4.0",
+      "width": 4032,
+      "height": 3024,
+      "date_accessed": "2026-07-20"
+    },
+    {
+      "slug": "vestrahorn",
+      "location_name": "Vestrahorn & Stokksnes",
+      "file_path": "assets/sourced_photos/vestrahorn.jpg",
+      "commons_title": "File:Klifatindur Vestrahorn Island Böhringer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klifatindur_Vestrahorn_Island_B%C3%B6hringer.jpg",
+      "artist": "Böhringer Friedrich",
+      "license": "CC BY-SA 4.0",
+      "width": 10438,
+      "height": 5334,
+      "date_accessed": "2026-07-20"
+    },
+    {
+      "slug": "systrafoss_systravatn",
+      "location_name": "Systrafoss & Systravatn Loop",
+      "file_path": "assets/sourced_photos/systrafoss_systravatn.jpg",
+      "commons_title": "File:Systrafoss 3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Systrafoss_3.jpg",
+      "artist": "Bromr",
+      "license": "CC BY-SA 4.0",
+      "width": 2448,
+      "height": 3264,
+      "date_accessed": "2026-07-20"
     }
   ],
   "failures": []

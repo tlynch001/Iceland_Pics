@@ -84,11 +84,6 @@ IMAGE_MANIFEST = [
         "commons_title": "File:17845-Skogafoss (22882095653).jpg",
     },
     {
-        "slug": "kvernufoss",
-        "location_name": "Kvernufoss",
-        "commons_title": "File:Kvernufoss - Iceland (54770778525).jpg",
-    },
-    {
         "slug": "vik",
         "location_name": "Vik i Myrdal (village church)",
         "commons_title": "File:Church in Vík í Mýrdal.jpg",
@@ -132,6 +127,26 @@ IMAGE_MANIFEST = [
         "slug": "blue_lagoon",
         "location_name": "Blue Lagoon",
         "commons_title": "File:Blue Lagoon Iceland hdsr 2019 10 19 9999 307.jpg",
+    },
+    {
+        "slug": "reynisfjall",
+        "location_name": "Reynisfjall Ridge Walk",
+        "commons_title": "File:View of Vik Iceland.jpg",
+    },
+    {
+        "slug": "mulagljufur",
+        "location_name": "Mulagljufur Canyon",
+        "commons_title": "File:Mulagljufur.jpg",
+    },
+    {
+        "slug": "vestrahorn",
+        "location_name": "Vestrahorn & Stokksnes",
+        "commons_title": "File:Klifatindur Vestrahorn Island Böhringer.jpg",
+    },
+    {
+        "slug": "systrafoss_systravatn",
+        "location_name": "Systrafoss & Systravatn Loop",
+        "commons_title": "File:Systrafoss 3.jpg",
     },
 ]
 
