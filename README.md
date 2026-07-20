@@ -9,6 +9,21 @@ The output is a 35-slide, 16:9 deck that works both as a planning document
 maps, GPS coordinates, visit times, safety notes) — plus a matching PDF, an
 image/map credit list, and a validation report.
 
+## Anchor Experience itinerary redesign
+
+**[`ANCHOR_EXPERIENCE_ITINERARY.md`](./ANCHOR_EXPERIENCE_ITINERARY.md)**
+contains a from-scratch research pass and itinerary redesign for hikers who
+want one memorable "Anchor Experience" per day instead of a checklist of
+attractions — researched hikes near Vík, between Vík and Skaftafell, and
+near Skaftafell/Jökulsárlón, each with distance, elevation, difficulty,
+crowd level, and a note on whether it fits a moderate, non-technical hiking
+style (3–6 miles, no scrambling, no ropes, no river fords). It ends with a
+sorted comparison table and a revised day-by-day itinerary. `data/itinerary.json`,
+`data/locations.json`, and `data/sources.json` have been updated to match
+this redesign; the presentation itself (photos, maps, and slide content for
+the newly added locations) has not yet been rebuilt from it — see that file
+for what would be needed to do so.
+
 ## What gets produced
 
 Running the full pipeline produces, in `output/`:
